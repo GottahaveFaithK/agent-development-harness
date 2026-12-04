@@ -2,6 +2,8 @@
 
 A Python command-line harness that coordinates several Pi agent roles to work through a software task in stages. It uses role-specific Markdown instructions and saves each run's artifacts as Markdown files.
 
+I designed this harness and have used it for months to guide software tasks through a structured, multi-role workflow. It uses Pi for specialized interview, planning, development, review, and validation roles, with human approval after requirements and planning, and escalation when an issue needs the user’s judgment. I’m sharing it after a friend asked to use it. AI tools assisted with implementation; I designed the workflow and reviewed and edited the role prompts.
+ 
 ## Workflow
 
 The harness runs a human-in-the-loop workflow:
