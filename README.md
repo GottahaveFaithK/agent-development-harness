@@ -10,7 +10,7 @@ The harness runs a human-in-the-loop workflow:
 2. **Planner** — proposes an implementation plan for your approval.
 3. **Developer** — implements the approved plan in the selected workspace.
 4. **Reviewer** — reviews the implementation against the request, requirements, and plan.
-5. **Validator** — decides whether review feedback warrants another developer pass. The developer/reviewer/validator cycle is capped by configuration.
+5. **Validator** — decides whether review feedback warrants another developer pass. The developer/reviewer/validator cycle is capped by configuration. The validator role can escalate a decision to the user if there is conflict between what the project requirements are and what is possible. It has done this for me before, and it provides the opportunity to end the cycle or to provide direction and continue the development.
 
 The prompts for these roles are in `roles/`. The harness records prompts, role outputs, approvals, and other run artifacts under `runs/`.
 
@@ -85,4 +85,4 @@ Run output is written to `runs/`. These artifacts can include your original requ
 
 ## Development note
 
-AI coding tools assisted with implementation. I designed the harness architecture, role responsibilities, workflow/state transitions, and human-in-the-loop approval points. I also reviewed and edited the role prompts and tested the workflow.
+AI coding tools assisted with implementation and README documentation. I designed the harness architecture, role responsibilities, workflow/state transitions, and human-in-the-loop approval points. I also reviewed and edited the role prompts and tested the workflow.
