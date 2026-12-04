@@ -83,6 +83,8 @@ The tests use fake role outputs and do not require a live model/API call.
 
 Run output is written to `runs/`. These artifacts can include your original request, your interview answers, prompts, model responses, and summaries of code changes. The repository ignores run contents by default; do not force-add them unless you have reviewed them and intend to publish them. Keep secrets and private project data out of prompts and committed files.
 
+If a run terminates due to the max validator limit and you wish to continue that line of development you can point the new harness session at the old artifact and it will pick up where the last session left off.
+
 ## Development note
 
 AI coding tools assisted with implementation and README documentation. I designed the harness architecture, role responsibilities, workflow/state transitions, and human-in-the-loop approval points. I also reviewed and edited the role prompts and tested the workflow.
