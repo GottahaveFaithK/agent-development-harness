@@ -1,0 +1,7 @@
+{
+  "pi_command": "pi",
+  "default_model": "gpt-5.6-luna",
+  "default_thinking": "medium",
+  "max_dev_review_cycles": 8,
+  "runs_dir": "runs"
+}
